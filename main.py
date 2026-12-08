@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "Two stars: he talks to me every day and waters me never \u2014 I am fluent in his voice and dying of thirst."
+LINE = "I have survived 47 days on vibes and one ice cube. My manager calls this 'low maintenance.'"
 
 
 def main() -> None:
